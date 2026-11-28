@@ -18,4 +18,4 @@ offers new versions in the app.
 
 ## What's in each version
 
-See [Releases](https://github.com/Idkfeju/frosties-releases/releases).
+See the full [update log](CHANGELOG.md), going back to the first Frosties, or the [Releases](https://github.com/Idkfeju/frosties-releases/releases) page.
