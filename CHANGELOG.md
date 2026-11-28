@@ -7,6 +7,16 @@ from 1.1.0 on, and Settings > App > What's new shows this same list.
 Download the newest version:
 https://github.com/Idkfeju/frosties-releases/releases/latest/download/FrostiesSetup.exe
 
+## 1.2.0 (Nov 28, 2026)
+Screenshots, GIFs, text on clips, a storage limit and a cleaner mic.
+
+- Screenshots: press Alt+F11 (change it in Settings). The picture saves with your clips and is copied, so Ctrl+V pastes it in Discord
+- GIFs: press GIF in the player to turn a clip (or the trimmed part) into a GIF under 10 MB, copied and ready to paste
+- Text: press Text in the player to add captions. Pick when each line shows, top/middle/bottom, size and outline or box, see it live over the video, then save a copy
+- Storage limit: Settings > Saving can keep your clips folder under 25 to 250 GB. The oldest clips go to the Recycle Bin first and favourites are always kept
+- Mic noise removal: fans, keyboard clicks and room hum are cut from your mic (on by default, under Microphone in Settings)
+- Screenshots and GIFs show in your library with SHOT and GIF tags, and open in a viewer
+
 ## 1.1.2 (Nov 28, 2026)
 Update logs.
 
