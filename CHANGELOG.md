@@ -2,10 +2,27 @@
 
 Every Frosties update, newest first. Numbered versions start at 1.0.0 (the first installer); the
 updates in between were sent as new installers, so they're listed by date. Frosties updates itself
-from 1.1.0 on, and Settings > App > What's new shows this same list.
+from 1.1.0 on, and What's new in Settings shows this same list.
 
 Download the newest version:
 https://github.com/Idkfeju/frosties-releases/releases/latest/download/FrostiesSetup.exe
+
+## 1.2.1 (Dec 1, 2026)
+A Record page like OBS, smooth recordings, separate settings and Save as ZIP.
+
+- Record page: a sharp 60 fps preview (press its corner button for a bigger one), a sound mixer with level bars, volume sliders and mute buttons, and the time, file size and free space
+- Status bar on the Record page, like OBS: fps, CPU use and dropped frames
+- Pause recordings: Alt+F8, or Pause on the Record page. Paused parts aren't in the video
+- Smooth recordings on busy PCs: recording with your processor now runs at normal priority with a bitrate limit, and rides out busy moments instead of freezing. In a test with every processor thread busy, frames went from over 90% repeated to none dropped
+- Clips and recordings each have their own quality, frame rate, resolution, monitor, volumes and hotkeys. Settings now has Clips, Recording, Sound sources and General tabs
+- Turn clipping or recording off. With clipping off, Frosties keeps nothing in RAM until you record or open the Record page
+- Automatic updates can be turned off in Settings > General
+- Save as ZIP: select clips, or right-click one, and save them as one ZIP file. Works for files over 4 GB
+- Clip player: arrows (or Ctrl+Left / Ctrl+Right) go to the previous or next clip, and the play button fades away a second after you pause
+- Mic noise removal now uses a voice AI that also takes out keyboard and mouse clicks. It's off by default: turn it on under Clips or Recording in Settings
+- Send to phone is safer: only devices on your home network can open the link, it stops working after 15 minutes, Stop sharing ends it, and it uses a plain link by default, so phones shouldn't show a security warning. Save to camera roll works again
+- Fixed: a recording could fail to save if you stopped it while a clip was still saving
+- Fixed: sound in recordings longer than about 3 hours, a cut-off end on some recordings, and recordings of another monitor starting late
 
 ## 1.2.0 (Nov 28, 2026)
 Screenshots, GIFs, a storage limit and a cleaner mic.
