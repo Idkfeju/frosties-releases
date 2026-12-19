@@ -7,6 +7,12 @@ from 1.1.0 on, and What's new in Settings shows this same list.
 Download the newest version:
 https://github.com/Idkfeju/frosties-releases/releases/latest/download/FrostiesSetup.exe
 
+## 1.2.2 (Dec 19, 2026)
+Make a ZIP from files anywhere on your PC.
+
+- New Make a ZIP page: drag clips in from your Desktop (or any folder), or press Choose files, then Save as ZIP. The files stay where they are
+- Dragging files onto Frosties now shows two spots: drop on the left to add videos to Frosties, or on the right to put them on the ZIP list
+
 ## 1.2.1 (Dec 1, 2026)
 A Record page like OBS, smooth recordings, separate settings and Save as ZIP.
 
